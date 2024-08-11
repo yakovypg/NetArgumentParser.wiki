@@ -1,1 +1,1 @@
-**NetArgumentParser** is a cross-platform, free and open source library for parsing command-line options, arguments and subcommands.
+**NetArgumentParser** is a cross-platform, free and open source library for parsing command-line options, arguments and subcommands. This library contains the main features of popular argument parsers such as `argparse`, as well as many of its own.
